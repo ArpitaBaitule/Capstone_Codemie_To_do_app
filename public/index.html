@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A simple task manager to organize your daily work." />
+  <title>TaskFlow – To-Do List</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">PERSONAL PRODUCTIVITY</p>
+        <h1>TaskFlow</h1>
+        <p class="subtitle">A little progress each day adds up.</p>
+      </div>
+      <div class="date-label" id="today-label"></div>
+    </header>
+
+    <section class="task-panel" aria-labelledby="task-heading">
+      <div class="panel-heading">
+        <div>
+          <h2 id="task-heading">My tasks</h2>
+          <p class="muted" id="task-count">Loading tasks...</p>
+        </div>
+      </div>
+
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-title">New task</label>
+        <input
+          id="task-title"
+          name="title"
+          type="text"
+          maxlength="120"
+          placeholder="What do you need to do?"
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Add task</button>
+      </form>
+      <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+      <nav class="filters" aria-label="Filter tasks">
+        <button class="filter-button active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="pending">Pending</button>
+        <button class="filter-button" type="button" data-filter="completed">Completed</button>
+      </nav>
+
+      <ul id="task-list" class="task-list" aria-label="Tasks"></ul>
+      <div id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">✓</div>
+        <h3>Nothing here yet</h3>
+        <p>Add a task above and make today count.</p>
+      </div>
+    </section>
+
+    <footer>TaskFlow · Simple tasks, steady progress</footer>
+  </main>
+</body>
+</html>

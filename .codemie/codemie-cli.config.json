@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "activeProfile": "default",
+  "profiles": {},
+  "codemieAssistants": [
+    {
+      "id": "218a5417-19e6-43f2-b161-c64842a2d6b1",
+      "name": "To-Do SDLC Implementer",
+      "slug": "to-do-sdlc-implementer",
+      "description": "An AI-driven SDLC development assistant for the existing To-Do List Manager repository (React + Vite + CSS + browser LocalStorage). It inspects the repository first, implements only approved enhancements with minimal, focused code changes, enforces task-title input validation (rejecting empty/whitespace-only titles) while preserving existing UI patterns, and ensures LocalStorage persistence is not reset or overwritten unnecessarily (including safe, backward-compatible migrations if the storage format changes). It updates/creates tests covering validation, task CRUD/complete behaviors, and LocalStorage read/write preservation; runs test commands and reports real outputs; performs a strict Git workflow by creating a new feature branch, committing changes, pushing the branch, and opening a pull request for human review without merging. It also provides concise implementation reports and code review notes, and surfaces conflicts/incomplete requirements instead of guessing.",
+      "project": "arpita_rajkumarbaitule@epam.com",
+      "registeredAt": "2026-11-25T16:57:38.830Z",
+      "registrationMode": "agent",
+      "agentTargets": [
+        "claude"
+      ]
+    }
+  ]
+}
